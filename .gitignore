@@ -1,0 +1,22 @@
+# Secrets: real keys and passwords must never reach GitHub
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+
+# Editor, tools and operating system
+.vscode/
+.claude/
+Thumbs.db
+.DS_Store
+*.log
